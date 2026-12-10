@@ -3,9 +3,9 @@
 import PackageDescription
 
 let frameworkRepo = "ShuftiPro-NFC-SPM"
-let version = "1.0.2"
+let version = "1.0.3"
 let frameworkZip = "ShuftiPro.xcframework.zip"
-let checksumValue = "01553eafff28710b5969dad00ed9237dadf522ee90a938236904c1285f0510d4" // swift package compute-checksum ShuftiPro.xcframework.zip
+let checksumValue = "4243eb846cdc3215a138c20557dff279ee4f8f96d413ff279111d427e67c3db1" // swift package compute-checksum ShuftiPro.xcframework.zip
 
 let package = Package(
     name: "ShuftiPro-NFC-SPM",
