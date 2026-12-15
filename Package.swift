@@ -3,7 +3,7 @@
 import PackageDescription
 
 let frameworkRepo = "ShuftiPro-NFC-SPM"
-let version = "1.0.3"
+let version = "1.0.4"
 let frameworkZip = "ShuftiPro.xcframework.zip"
 let checksumValue = "4243eb846cdc3215a138c20557dff279ee4f8f96d413ff279111d427e67c3db1" // swift package compute-checksum ShuftiPro.xcframework.zip
 
@@ -21,7 +21,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/shuftipro/shufti-nfc-spm-dependencies.git", exact: "1.1.0")
+        .package(url: "https://github.com/shuftipro/shufti-nfc-spm-dependencies.git", exact: "1.1.1")
     ],
     targets: [
         .binaryTarget(
